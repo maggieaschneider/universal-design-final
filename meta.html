@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About this site | No Bad Seats</title>
+    <meta name="description" content="How this site was built and tested for accessibility, plus an accessibility statement and sources.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bodoni+Moda:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="masthead">
+    <div class="masthead-inner">
+        <a class="brand" href="index.html">No Bad Seats</a>
+        <nav class="site-nav" aria-labelledby="main-nav-title">
+            <h2 id="main-nav-title" class="sr-only">Main navigation</h2>
+            <ul>
+                <li><a href="why.html">Why</a></li>
+                <li><a href="what.html">What</a></li>
+                <li><a href="how.html">How</a></li>
+                <li><a href="meta.html" aria-current="page">Meta</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <div class="page-head">
+        <div class="wrap">
+            <h1>Meta</h1>
+            <p class="lead">This site has to follow the advice it gives. Here is how it does.</p>
+        </div>
+    </div>
+    <div class="wrap content">
+        <section id="built">
+            <h2>How this site was built</h2>
+            <ul>
+                <li><strong>Mobile first.</strong> The base CSS is for phones. Media queries add columns and spacing at tablet and desktop widths.</li>
+                <li><strong>Semantic HTML5.</strong> Every page has a skip link, header, nav, main, and footer, with one h1 and a logical heading order.</li>
+                <li><strong>One shared stylesheet</strong> and no JavaScript, so there is little to break.</li>
+                <li><strong>Readable type.</strong> Atkinson Hyperlegible for body text, which was designed for low-vision readers, and Bodoni Moda for big headlines.</li>
+                <li><strong>Simple palette.</strong> Paper, ink, and one yellow accent. All text and background pairs pass WCAG AA contrast (see the table on the How page).</li>
+                <li><strong>Visible focus.</strong> A black outline with a yellow halo shows up on both light and dark backgrounds.</li>
+                <li><strong>Reduced motion respected,</strong> and there is no animation.</li>
+            </ul>
+        </section>
+
+        <section id="testing-results">
+            <h2>Testing</h2>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="What each test checks table">
+                <table>
+                    <caption>How this site is tested</caption>
+                    <thead>
+                        <tr><th scope="col">Test</th><th scope="col">What it checks</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">W3C HTML validator</th><td>Whether the HTML is written correctly, with no broken tags, missing attributes, or invalid nesting that could confuse browsers and assistive technology.</td></tr>
+                        <tr><th scope="row">WAVE</th><td>Common accessibility errors like missing alt text, missing form labels, empty links, and color contrast that is too low.</td></tr>
+                        <tr><th scope="row">HTML5 Outliner</th><td>The heading structure of each page, to make sure the outline makes sense and no heading levels are skipped.</td></tr>
+                        <tr><th scope="row">Keyboard only</th><td>Whether every link and button can be reached with the Tab key, in a logical order, with a focus outline you can always see.</td></tr>
+                        <tr><th scope="row">Screen reader</th><td>What a blind or low-vision user hears: landmarks, headings, link text, table headers, and image descriptions.</td></tr>
+                        <tr><th scope="row">Phone, tablet, desktop, and 200% zoom</th><td>Whether the layout adapts to different screen sizes and still works when text is enlarged, with no sideways scrolling or cut-off content.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="statement">
+            <h2>Accessibility statement</h2>
+            <p>This site aims to meet WCAG 2.2 Level AA. It was built for a class project and tested by its author.</p>
+        </section>
+
+        <section id="sources">
+            <h2>Sources</h2>
+            <ul>
+                <li>WebAIM, The WebAIM Million (2025 and 2026 reports)</li>
+                <li>World Health Organization, Disability fact sheet</li>
+                <li>Centers for Disease Control and Prevention, Disability and Health data</li>
+                <li>W3C, Web Content Accessibility Guidelines (WCAG) 2.2</li>
+                <li>Center for Universal Design, NC State University</li>
+                <li>Microsoft Inclusive Design toolkit</li>
+                <li>Angela Glover Blackwell, &ldquo;The Curb-Cut Effect&rdquo;</li>
+            </ul>
+        </section>
+        <p class="next-link"><a class="button" href="index.html">Back to the lobby</a></p>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>No Bad Seats &middot; a universal design guide by Maggie Schneider</p>
+        <p>CSCI 3150, Fall 2026 &middot; <a href="https://maggieaschneider.github.io/universal-design/index.html">Back to my class portal</a></p>
+    </div>
+</footer>
+
+</body>
+</html>

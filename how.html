@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to build it | No Bad Seats</title>
+    <meta name="description" content="How to build universally designed websites: semantic HTML, contrast, keyboard access, forms, layout, and testing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bodoni+Moda:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="masthead">
+    <div class="masthead-inner">
+        <a class="brand" href="index.html">No Bad Seats</a>
+        <nav class="site-nav" aria-labelledby="main-nav-title">
+            <h2 id="main-nav-title" class="sr-only">Main navigation</h2>
+            <ul>
+                <li><a href="why.html">Why</a></li>
+                <li><a href="what.html">What</a></li>
+                <li><a href="how.html" aria-current="page">How</a></li>
+                <li><a href="meta.html">Meta</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <div class="page-head">
+        <div class="wrap">
+            <h1>How</h1>
+            <p class="lead">The code. Short, real examples you can copy into your own work.</p>
+        </div>
+    </div>
+    <div class="wrap content">
+        <nav class="jump-nav" aria-labelledby="jump-heading">
+            <h2 id="jump-heading">On this page</h2>
+            <ul>
+                <li><a href="#semantics">Semantic HTML5</a></li>
+                <li><a href="#alt">Text alternatives</a></li>
+                <li><a href="#contrast">Color and contrast</a></li>
+                <li><a href="#keyboard">Keyboard and focus</a></li>
+                <li><a href="#forms">Forms</a></li>
+                <li><a href="#layout">Legibility and layout</a></li>
+                <li><a href="#motion">Motion</a></li>
+                <li><a href="#aria">ARIA, carefully</a></li>
+                <li><a href="#testing">Testing checklist</a></li>
+            </ul>
+        </nav>
+
+        <section id="semantics">
+            <h2>Semantic HTML5</h2>
+            <p>Use elements for what they mean. Landmarks let screen reader users jump straight to the navigation or the main content, and headings make an outline of the page.</p>
+<pre tabindex="0"><code>&lt;header&gt;...&lt;/header&gt;
+&lt;nav aria-label="Main"&gt;...&lt;/nav&gt;
+&lt;main id="main"&gt;
+  &lt;h1&gt;Page title&lt;/h1&gt;
+  &lt;section&gt;
+    &lt;h2&gt;Section title&lt;/h2&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</code></pre>
+            <p>One <code>h1</code> per page, and do not skip heading levels. Use <code>button</code> for actions and <code>a</code> for links. Use <code>th</code> with <code>scope</code> for table headers.</p>
+        </section>
+
+        <section id="alt">
+            <h2>Text alternatives</h2>
+            <p>Alt text says what an image is for, not just what it looks like. If an image is only decoration, use an empty alt so screen readers skip it.</p>
+<pre tabindex="0"><code>&lt;img src="chart.png" alt="Bar chart: 95.9% of home pages have WCAG failures"&gt;
+&lt;img src="swirl.svg" alt=""&gt;</code></pre>
+            <p>Video needs captions, and audio needs a transcript.</p>
+        </section>
+
+        <section id="contrast">
+            <h2>Color and contrast</h2>
+            <p>WCAG AA asks for a contrast ratio of at least 4.5:1 for normal text and 3:1 for large text and interface parts like button borders. Never use color as the only way to show something, like an error that is only red.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Contrast ratio examples table">
+                <table>
+                    <caption>Real contrast ratios</caption>
+                    <thead>
+                        <tr><th scope="col">Text color</th><th scope="col">Background</th><th scope="col">Ratio</th><th scope="col">Passes AA for body text?</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">#111111</th><td>#f5efe0 (this site)</td><td>16.5:1</td><td>Yes</td></tr>
+                        <tr><th scope="row">#ffd60a</th><td>#111111 (this site)</td><td>13.4:1</td><td>Yes</td></tr>
+                        <tr><th scope="row">#767676</th><td>#ffffff</td><td>4.54:1</td><td>Yes, barely</td></tr>
+                        <tr><th scope="row">#777777</th><td>#ffffff</td><td>4.48:1</td><td>No</td></tr>
+                        <tr><th scope="row">#949494</th><td>#ffffff</td><td>3.03:1</td><td>No</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Check your own colors with the WebAIM Contrast Checker.</p>
+        </section>
+
+        <section id="keyboard">
+            <h2>Keyboard and focus</h2>
+            <p>Unplug your mouse and try your site. You should be able to reach everything with Tab, and always see where you are. Add a skip link as the first thing on the page, and never remove the focus outline without replacing it.</p>
+<pre tabindex="0"><code>&lt;a class="skip-link" href="#main"&gt;Skip to main content&lt;/a&gt;
+
+a:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #ffd60a;
+}</code></pre>
+        </section>
+
+        <section id="forms">
+            <h2>Forms</h2>
+            <p>Every input needs a visible label that is connected to it. Placeholders are not labels. Say which fields are required, add <code>autocomplete</code> for personal info, and write error messages that explain how to fix the problem.</p>
+<pre tabindex="0"><code>&lt;label for="email"&gt;Email&lt;/label&gt;
+&lt;input type="email" id="email" name="email"
+       autocomplete="email" required&gt;</code></pre>
+        </section>
+
+        <section id="layout">
+            <h2>Legibility and layout</h2>
+            <p>Pick a readable font, set body text around 18px (<code>1.125rem</code>) with generous line spacing, and use relative units so text resizes. Build for phones first, then add media queries for bigger screens. Test by zooming to 200%.</p>
+<pre tabindex="0"><code>body { font-size: 1.125rem; line-height: 1.7; }
+
+.cards { display: grid; gap: 1rem; }
+
+@media (min-width: 40em) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}</code></pre>
+        </section>
+
+        <section id="motion">
+            <h2>Motion</h2>
+            <p>Animation can make some people dizzy or sick. Respect the reduced-motion setting, do not autoplay video, and never flash content.</p>
+<pre tabindex="0"><code>@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}</code></pre>
+        </section>
+
+        <section id="aria">
+            <h2>ARIA, carefully</h2>
+            <p>The first rule of ARIA is to use a real HTML element if one exists. ARIA can add a label or describe a state, but it cannot fix broken markup. WebAIM&rsquo;s 2025 report found that home pages using ARIA had more than twice as many detected errors as pages without it. More ARIA does not mean more accessible.</p>
+        </section>
+
+        <section id="testing">
+            <h2>Testing checklist</h2>
+            <ol>
+                <li>Run the W3C HTML validator.</li>
+                <li>Run WAVE and fix every error and contrast issue.</li>
+                <li>Check the heading outline with the HTML5 Outliner.</li>
+                <li>Use only the keyboard: Tab through the page and watch the focus.</li>
+                <li>Listen with a screen reader (VoiceOver or NVDA).</li>
+                <li>Zoom to 200% and resize to phone width.</li>
+            </ol>
+            <p>Automated tools only find some problems. A real person using the page finds the rest.</p>
+        </section>
+        <p class="next-link"><a class="button" href="meta.html">Next: how this site was built</a></p>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>No Bad Seats &middot; a universal design guide by Maggie Schneider</p>
+        <p>CSCI 3150, Fall 2026 &middot; <a href="https://maggieaschneider.github.io/universal-design/index.html">Back to my class portal</a></p>
+    </div>
+</footer>
+
+</body>
+</html>
+

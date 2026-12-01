@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is universal design | No Bad Seats</title>
+    <meta name="description" content="What universal design is: the seven principles, WCAG and POUR, and who it helps.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bodoni+Moda:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="masthead">
+    <div class="masthead-inner">
+        <a class="brand" href="index.html">No Bad Seats</a>
+        <nav class="site-nav" aria-labelledby="main-nav-title">
+            <h2 id="main-nav-title" class="sr-only">Main navigation</h2>
+            <ul>
+                <li><a href="why.html">Why</a></li>
+                <li><a href="what.html" aria-current="page">What</a></li>
+                <li><a href="how.html">How</a></li>
+                <li><a href="meta.html">Meta</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <div class="page-head">
+        <div class="wrap">
+            <h1>What</h1>
+            <p class="lead">Universal design, explained without the textbook voice.</p>
+        </div>
+    </div>
+    <div class="wrap content">
+        <section id="definition">
+            <h2>What is universal design?</h2>
+            <p>Universal design was defined in 1997 by architect Ron Mace and a group at the Center for Universal Design at NC State. The idea: design products and spaces so that as many people as possible can use them, without needing special adaptations.</p>
+            <p>Think of one front door with no steps, instead of a front door with stairs and a back door with a ramp. Everyone goes in the same way.</p>
+        </section>
+
+        <section id="principles">
+            <h2>The seven principles</h2>
+            <p>Each principle comes with an example for the web.</p>
+            <div class="card-grid">
+                <div class="card"><h3>Equitable use</h3><p>One site that works for everyone, not a separate &ldquo;accessible version.&rdquo;</p></div>
+                <div class="card"><h3>Flexibility in use</h3><p>Works with a mouse, keyboard, touch, or voice, and text can be resized.</p></div>
+                <div class="card"><h3>Simple and intuitive</h3><p>Plain language and navigation that is in the same place on every page.</p></div>
+                <div class="card"><h3>Perceptible information</h3><p>Alt text, captions, and strong contrast, so information gets through more than one way.</p></div>
+                <div class="card"><h3>Tolerance for error</h3><p>Clear form errors that say how to fix the problem, and a way to go back.</p></div>
+                <div class="card"><h3>Low physical effort</h3><p>Big tap targets, no tiny precise gestures, and no timers that punish slow users.</p></div>
+                <div class="card"><h3>Size and space</h3><p>A layout that reflows on small phones, big monitors, and zoomed-in screens.</p></div>
+            </div>
+        </section>
+
+        <section id="terms">
+            <h2>Universal, accessible, and inclusive</h2>
+            <p>These words get mixed up. Here is how they are different.</p>
+            <dl class="terms">
+                <dt>Accessibility</dt>
+                <dd>Meeting a standard so people with disabilities can use your product. It often gets fixed after the fact.</dd>
+                <dt>Inclusive design</dt>
+                <dd>Involving people with different abilities and backgrounds in the design process, so you are not guessing.</dd>
+                <dt>Universal design</dt>
+                <dd>Building one solution that works for the widest range of people from the start.</dd>
+            </dl>
+        </section>
+
+        <section id="wcag">
+            <h2>POUR and WCAG</h2>
+            <p>The Web Content Accessibility Guidelines (WCAG), from the W3C, are the technical standard. They are organized around four ideas, called POUR.</p>
+            <div class="card-grid">
+                <div class="card"><h3>Perceivable</h3><p>People can see, hear, or feel the content.</p></div>
+                <div class="card"><h3>Operable</h3><p>People can use every control, with any input.</p></div>
+                <div class="card"><h3>Understandable</h3><p>The content and the interface make sense.</p></div>
+                <div class="card"><h3>Robust</h3><p>It works with different browsers and assistive technology.</p></div>
+            </div>
+            <p>WCAG has three levels: A, AA, and AAA. Level AA is the usual target, and it is what laws and policies usually point to. This site aims for WCAG 2.2 AA.</p>
+        </section>
+
+        <section id="people">
+            <h2>Who benefits, and how they browse</h2>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Users and assistive tools table">
+                <table>
+                    <caption>Different people, different tools</caption>
+                    <thead>
+                        <tr><th scope="col">Who</th><th scope="col">Tools they may use</th><th scope="col">What they need from you</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Blind or low vision</th><td>Screen readers, magnifiers, zoom</td><td>Real headings, alt text, high contrast, text that reflows</td></tr>
+                        <tr><th scope="row">Deaf or hard of hearing</th><td>Captions, transcripts</td><td>Captions and transcripts for audio and video</td></tr>
+                        <tr><th scope="row">Motor disabilities</th><td>Keyboard, switch devices, voice control</td><td>Everything works without a mouse, with big targets</td></tr>
+                        <tr><th scope="row">Cognitive or neurodivergent</th><td>Reader modes, spell check, extensions</td><td>Plain language, predictable layout, no surprises</td></tr>
+                        <tr><th scope="row">Seizure or motion sensitive</th><td>Reduced-motion settings</td><td>No flashing, and motion that can be turned off</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="examples">
+            <h2>Universal design in real life</h2>
+            <p>Closed captions started as a deaf-access feature and now run in gyms, airports, and bedrooms. Curb cuts, automatic doors, and audiobooks work the same way.</p>
+            <p>Theater is a good example. Many Broadway shows offer open-captioned, ASL-interpreted, audio-described, and relaxed (sensory-friendly) performances. The goal is the same as the web: make sure every seat gets the show.</p>
+        </section>
+        <p class="next-link"><a class="button" href="how.html">Next: how to build it</a></p>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>No Bad Seats &middot; a universal design guide by Maggie Schneider</p>
+        <p>CSCI 3150, Fall 2026 &middot; <a href="https://maggieaschneider.github.io/universal-design/index.html">Back to my class portal</a></p>
+    </div>
+</footer>
+
+</body>
+</html>

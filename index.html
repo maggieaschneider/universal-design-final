@@ -1,1 +1,84 @@
-homepage for universal design final
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>No Bad Seats | Universal design for people who build the web</title>
+    <meta name="description" content="A guide to universal design for web designers and developers: why it matters, what it is, and how to build it.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bodoni+Moda:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="masthead">
+    <div class="masthead-inner">
+        <a class="brand" href="index.html">No Bad Seats</a>
+        <nav class="site-nav" aria-labelledby="main-nav-title">
+            <h2 id="main-nav-title" class="sr-only">Main navigation</h2>
+            <ul>
+                <li><a href="why.html">Why</a></li>
+                <li><a href="what.html">What</a></li>
+                <li><a href="how.html">How</a></li>
+                <li><a href="meta.html">Meta</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <div class="hero">
+        <div class="wrap">
+            <h1 id="hero-title">No bad seats.</h1>
+            <p>A great theater works for everyone in the house. The web should too. This is a guide to universal design for the people who build it.</p>
+            <a class="button" href="why.html">Start with why</a>
+        </div>
+    </div>
+
+    <section class="program" aria-labelledby="program-title">
+        <div class="wrap">
+            <h2 id="program-title">Tonight&rsquo;s program</h2>
+            <p>Three parts, one argument: everyone should get a good seat.</p>
+            <ul class="program-list">
+                <li><a href="why.html">
+                    <span class="act">Act I</span>
+                    <span class="act-title">Why</span>
+                    <span class="act-desc">The case for building for everyone, with real numbers on how the web is doing right now.</span>
+                </a></li>
+                <li><a href="what.html">
+                    <span class="act">Act II</span>
+                    <span class="act-title">What</span>
+                    <span class="act-desc">What universal design actually is, its seven principles, and who it helps.</span>
+                </a></li>
+                <li><a href="how.html">
+                    <span class="act">Act III</span>
+                    <span class="act-title">How</span>
+                    <span class="act-desc">The code: semantic HTML, contrast, keyboard access, forms, and how to test it.</span>
+                </a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="band" aria-labelledby="band-label">
+        <div class="wrap">
+            <h2 id="band-label" class="sr-only">The state of the web</h2>
+            <blockquote>
+                <p>In 2026, 95.9% of the top million home pages had accessibility failures that an automated tool could detect.</p>
+                <p><cite>WebAIM Million, February 2026</cite></p>
+            </blockquote>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <p>No Bad Seats &middot; a universal design guide by Maggie Schneider</p>
+        <p>CSCI 3150, Fall 2026 &middot; <a href="https://maggieaschneider.github.io/universal-design/index.html">Back to my class portal</a></p>
+    </div>
+</footer>
+
+</body>
+</html>
